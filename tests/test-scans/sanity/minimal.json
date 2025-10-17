@@ -1,0 +1,16 @@
+{
+  "files": [
+    {
+      "path": "manifests",
+      "type": "directory"
+    },
+    {
+      "path": "manifests/copyright",
+      "type": "file"
+    },
+    {
+      "path": "manifests/FirebaseAnalytics.podspec.json",
+      "type": "file"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+about_resource: .
+name: ScanCode Workbench
+license_expression: apache-2.0
+copyright: Copyright (c) nexB Inc. and others.
+homepage_url: https://www.aboutcode.org/
+license: apache-2.0
+owner: nexB Inc.
+notice_file: NOTICE
+vcs_url: git+https://github.com/aboutcode-org/scancode-workbench
+bug_tracking_url: https://github.com/aboutcode-org/scancode-workbench/issues
